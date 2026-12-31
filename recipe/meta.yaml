@@ -3,7 +3,7 @@
 
 package:
   name: r-ggarrow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 659a7c91ebde849ef9b964058b2a79b49cac2f258438d31920748e7b10cc6687
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
