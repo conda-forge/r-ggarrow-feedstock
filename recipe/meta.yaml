@@ -1,4 +1,4 @@
-{% set version = '0.2.0' %}
+{% set version = "0.2.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggarrow_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggarrow/ggarrow_{{ version }}.tar.gz
-  sha256: 659a7c91ebde849ef9b964058b2a79b49cac2f258438d31920748e7b10cc6687
+  sha256: 25d9f8be419ef967934c48f35cec8d751db28cdd2b507b2dc6482b8d788a45e6
 
 build:
   number: 0
@@ -56,9 +56,7 @@ about:
   home: https://teunbrand.github.io/ggarrow/
   dev_url: https://github.com/teunbrand/ggarrow
   license: MIT
-  summary: A 'ggplot2' extension that adds specialised arrow geometry layers. It offers more
-    arrow options than the standard 'grid' arrows that are built-in many line-based
-    geom layers.
+  summary: A 'ggplot2' extension that adds specialised arrow geometry layers. It offers more arrow options than the standard 'grid' arrows that are built-in many line-based geom layers.
   license_family: MIT
   license_file:
     - '{{ environ["PREFIX"] }}/lib/R/share/licenses/MIT'
